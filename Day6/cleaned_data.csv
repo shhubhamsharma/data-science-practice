@@ -1,0 +1,7 @@
+Name,City,Score,Age,Gender,Category
+Alice,Delhi,65.0,25.0,Female,Medium
+Bob,Mumbai,80.0,30.0,Male,Medium
+Charlie,Delhi,77.0,35.0,Male,Medium
+Eve,Pune,75.0,,Female,Medium
+Frank,Bangalore,85.0,29.0,Male,Medium
+,Mumbai,92.0,33.0,Female,High
